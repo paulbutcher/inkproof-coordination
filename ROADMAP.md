@@ -281,8 +281,10 @@ The Parity 1 reviews' reuse findings: Web decodes `inkproof-series` and publishe
 
 Reuse 2 is accepted (2026-11-28, [#262](http://localhost:3000/tentenths/inkproof-coordination/issues/262)). Its architecture finding follows outside any milestone: Gpu replaces `layerRuns` and `layerKeys` with core's `List.splitBy`, `eraseDups` and `mergeSort` ([inkproof-gpu#96](http://localhost:3000/tentenths/inkproof-gpu/issues/96), [#263](http://localhost:3000/tentenths/inkproof-coordination/issues/263)).
 
+## Wheel 1
+
+A chart whose view is only for the cursor lets the page scroll: web tells it from a zoomable one ([inkproof-web#178](http://localhost:3000/tentenths/inkproof-web/issues/178)), then Demos marks which charts zoom ([inkproof-demos#267](http://localhost:3000/tentenths/inkproof-demos/issues/267)), from [#271](http://localhost:3000/tentenths/inkproof-coordination/issues/271) (2026-11-30).
+
 ## Status
 
-Every milestone is accepted and no repository has open work (2026-11-30); the requirements hold nothing more to brief. What remains is the human's: checking the Demos pages against uPlot and measuring PERF-1, PERF-3 and ACC-1 on devices.
-
-Status: finished
+Wheel 1 is open (2026-11-30); the requirements hold nothing more to brief. What remains is the human's: checking the Demos pages against uPlot and measuring PERF-1, PERF-3 and ACC-1 on devices.
