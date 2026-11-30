@@ -285,6 +285,10 @@ Reuse 2 is accepted (2026-11-28, [#262](http://localhost:3000/tentenths/inkproof
 
 A chart whose view is only for the cursor lets the page scroll: web tells it from a zoomable one ([inkproof-web#178](http://localhost:3000/tentenths/inkproof-web/issues/178)), then Demos marks which charts zoom ([inkproof-demos#267](http://localhost:3000/tentenths/inkproof-demos/issues/267)), from [#271](http://localhost:3000/tentenths/inkproof-coordination/issues/271) (2026-11-30).
 
+Wheel 1 is accepted (2026-11-30, [#273](http://localhost:3000/tentenths/inkproof-coordination/issues/273)): web v0.38.0 and demos v0.53.1.
+
 ## Status
 
-Wheel 1 is open (2026-11-30); the requirements hold nothing more to brief. What remains is the human's: checking the Demos pages against uPlot and measuring PERF-1, PERF-3 and ACC-1 on devices.
+The project is finished as far as its requirements go (Wheel 1 accepted 2026-11-30); the requirements hold nothing more to brief. What remains is the human's: checking the Demos pages against uPlot and measuring PERF-1, PERF-3 and ACC-1 on devices.
+
+Status: finished
