@@ -287,8 +287,18 @@ A chart whose view is only for the cursor lets the page scroll: web tells it fro
 
 Wheel 1 is accepted (2026-11-30, [#273](http://localhost:3000/tentenths/inkproof-coordination/issues/273)): web v0.38.0 and demos v0.53.1.
 
-## Status
+## Bench 1
 
-The project is finished as far as its requirements go (Wheel 1 accepted 2026-11-30); the requirements hold nothing more to brief. What remains is the human's: checking the Demos pages against uPlot and measuring PERF-1, PERF-3 and ACC-1 on devices.
+Measure the charts beside uPlot 1.6.32 on the macOS runner and fail CI on a regression (PERF-5), from [#278](http://localhost:3000/tentenths/inkproof-coordination/issues/278) (2026-12-01). In dependency order:
 
-Status: finished
+1. GPU test suite split for the macOS runner: [inkproof-demos#282](http://localhost:3000/tentenths/inkproof-demos/issues/282), [inkproof-web#185](http://localhost:3000/tentenths/inkproof-web/issues/185), [inkproof-gpu#106](http://localhost:3000/tentenths/inkproof-gpu/issues/106). Until demos#282 is on main, demos has no macOS run to measure on.
+2. Memory per envelope column: [inkproof-gpu#103](http://localhost:3000/tentenths/inkproof-gpu/issues/103), released as Gpu 0.26.2, then [inkproof-scene#102](http://localhost:3000/tentenths/inkproof-scene/issues/102).
+3. Chart redraw on request: [inkproof-web#182](http://localhost:3000/tentenths/inkproof-web/issues/182), for the 10M page's redraw times.
+4. Start-up cost per page: [inkproof-demos#274](http://localhost:3000/tentenths/inkproof-demos/issues/274) and [#277](http://localhost:3000/tentenths/inkproof-demos/issues/277).
+5. uPlot's 10M-point and 600-series pages: [inkproof-demos#270](http://localhost:3000/tentenths/inkproof-demos/issues/270); the 600-series page waits on step 2.
+6. Regression gate: [inkproof-demos#272](http://localhost:3000/tentenths/inkproof-demos/issues/272); its baseline waits on the human pasting the Gate columns line from two macOS runs of one commit, once step 1 is on main.
+7. Publish the results: [inkproof-demos#271](http://localhost:3000/tentenths/inkproof-demos/issues/271), after #270 and #272.
+
+Acceptance: uPlot's bench, 10M and 600-series pages are measured on the macOS runner beside uPlot 1.6.32; CI fails on a regression over 10% against a committed baseline, with the run-to-run spread recorded on inkproof-demos#272 (PERF-5); the README's Performance section and the comparison page are deployed and name the commit they were measured on.
+
+What remains for 1.0 is the human's: PERF-1, PERF-3 and ACC-1 on devices, and checking the Demos pages against uPlot. The project is not finished until Bench 1 is accepted.
